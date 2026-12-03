@@ -65,7 +65,7 @@ resources:
 
 ::: {#hero-heading}
 
-I’m a DPhil candidate in [Politics](https://www.politics.ox.ac.uk/course/dphil-politics) at the University of Oxford (DPIR). My research examines fiscal–monetary interactions, public opinion, and political economy. Previously, I completed an MSc in Political Science and Political Economy and a BSc in Politics and International Relations at the London School of Economics and Political Science (LSE).
+I’m a [DPhil candidate in Politics](https://www.politics.ox.ac.uk/person/dianyi-yang) at the University of Oxford (DPIR). My research examines fiscal–monetary interactions, public opinion, and political economy. Previously, I completed an MSc in Political Science and Political Economy and a BSc in Politics and International Relations at the London School of Economics and Political Science (LSE).
 
 [READ MORE &rarr;](/about){.about-links .subtitle}
 
