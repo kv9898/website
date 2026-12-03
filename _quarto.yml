@@ -68,6 +68,7 @@ website:
       <a class="link-dark me-1" href="https://github.com/kv9898" title="github" target="_blank" rel="noopener">{{< fa brands github >}}</a>
       <a class="link-dark me-1" href="https://www.youtube.com/@dianyiyang5977" title="youtube" target="_blank" rel="noopener">{{< fa brands youtube >}}</a>
       <a class="link-dark me-1" href="https://www.instagram.com/yangdianyi" title="instagram" target="_blank" rel="noopener">{{< fa brands instagram >}}</a>
+      <a class="link-dark me-1" href="https://www.politics.ox.ac.uk/person/dianyi-yang" title="Oxford profile" aria-label="Oxford profile" target="_blank" rel="noopener">{{< bi building >}}</a>
       <a class="link-dark me-1" href="https://orcid.org/0009-0004-4652-3429" title="orcid" target="_blank" rel="noopener">{{< ai orcid >}}</a> 
       <a class="link-dark me-1" href="https://www.researchgate.net/profile/Dianyi-Yang" title="ResearchGate" target="_blank" rel="noopener">{{< ai researchgate >}}</a>
       <a class="link-dark me-1" href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=5789803" title="SSRN" target="_blank" rel="noopener">{{< ai ssrn >}}</a>
