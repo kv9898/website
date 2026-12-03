@@ -19,6 +19,9 @@ about:
     - icon: instagram
       aria-label: "Instagram"
       href: https://www.instagram.com/yangdianyi
+    - icon: building
+      aria-label: "Oxford profile"
+      href: https://www.politics.ox.ac.uk/person/dianyi-yang
     - text: "{{< ai orcid >}}"
       aria-label: "ORCID"
       href: https://orcid.org/0009-0004-4652-3429
